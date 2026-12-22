@@ -186,7 +186,7 @@ h3 { font-size: 1.15rem; font-weight: 700; }
 .pb-head { display: flex; align-items: center; gap: 28px; margin-bottom: 60px; }
 .pb-logo {
   width: 120px; height: 120px; flex: none; border-radius: 50%;
-  background: url("images/pollibee/logo-pollibee.png") no-repeat; background-size: 360px auto; background-position: -2px -5px;
+  background: url("logo-pollibee.png") no-repeat; background-size: 360px auto; background-position: -2px -5px;
   box-shadow: 0 0 0 6px rgba(255,255,255,.08), 0 20px 40px rgba(0,0,0,.35);
 }
 .pb-head h2 { color: #fff; font-size: clamp(2.4rem, 5vw, 3.6rem); line-height: 1; }
