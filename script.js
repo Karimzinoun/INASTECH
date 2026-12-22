@@ -81,12 +81,13 @@ faqItems.forEach((item) =>
 document.getElementById("contactForm").addEventListener("submit", (e) => {
   e.preventDefault();
   const data = new FormData(e.target);
+  const entreprise = (data.get("entreprise") || "").trim();
   const texte =
-    `Bonjour, je m'appelle ${data.get("nom")}.\n` +
-    `Projet : ${data.get("type")}\n\n` +
+    `Bonjour, je m'appelle ${data.get("nom")}` + (entreprise ? ` (${entreprise})` : "") + `.\n` +
+    `Objet : ${data.get("type")}\n\n` +
     `${data.get("message")}`;
   if (e.submitter && e.submitter.dataset.via === "email") {
-    const sujet = `Demande de devis — ${data.get("type")}`;
+    const sujet = `IAINAS — ${data.get("type")}`;
     window.location.href = `mailto:Z.Karim@iainas.com?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(texte)}`;
   } else {
     window.open(`https://wa.me/212661777702?text=${encodeURIComponent(texte)}`, "_blank");
